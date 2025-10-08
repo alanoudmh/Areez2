@@ -1,0 +1,21 @@
+.header {
+    width: 100%;
+    background: linear-gradient(90deg, #2d8ac7, #79c5e8);
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  }
+  
+  .header-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .header-logo {
+    height: 120px;
+    object-fit: contain;
+  }
+  

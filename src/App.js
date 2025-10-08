@@ -1,23 +1,33 @@
-import logo from './logo.svg';
+import Header from './header.js';
+import Post from './Post.js';
 import './App.css';
+import SideMenue from './SideMenue.js';
+
+const showCategories = true;
 
 function App() {
+  const posts = [
+    { id: 1, title: "Our Services", content: "Gap analysis in resource management systems" },
+    { id: 2, title: "Our Products", content: "Makeen" },
+    { id: 3, title: "Our Customers", content: "أرض القصيم" }
+  ];
+
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <Header />
+      <div className="main-container">
+        <div className="posts-container">
+          {posts.map((post) => (
+            <Post key={post.id} title={post.title} content={post.content} />
+          ))}
+        </div>
+
+        {showCategories && (
+          <div className="side-container">
+            <SideMenue />
+          </div>
+        )}
+      </div>
     </div>
   );
 }
